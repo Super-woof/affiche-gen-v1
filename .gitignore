@@ -1,0 +1,11 @@
+
+__pycache__/
+*.rar
+*.spec
+dist/
+build/
+*conf.ini
+png/
+raw/
+webp/
+*.exe
